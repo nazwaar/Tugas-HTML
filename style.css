@@ -1,0 +1,77 @@
+/* body{
+    background-color: #faedcd;
+} */
+
+h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 50px;
+}
+
+.nav{
+    
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.nav a{
+    text-decoration: none;
+}
+
+.content{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.content img{
+    width: 400px;
+    height: 400px;
+}
+
+.judul{
+    width: 250px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.button {
+  background-color: #52796f;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  border-radius: 30px;
+}
+
+.text{
+    text-align: center;
+    padding: 20px;
+}
+
+.program{
+    display: flex;
+    text-align: center;
+}
+
+.program div{
+    background-color: grey;
+    width: 100%;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;  
+    justify-content: center;
+}
+
+@media(min-width: 600px){
+    .container-dua{
+        display: flex;
+        justify-content: space-between;
+    }
+}

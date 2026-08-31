@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+</head>
+<body bgcolor="#FFF4BF">
+    <!-- Header -->
+     <header>
+        <center>
+            <!-- Navigasi -->
+             <nav>
+                <a href="formulirPendaftaran.html">Formulir Pendaftaran</a> |
+                <a href="tabelPeserta.html">Tabel Peserta</a>
+             </nav>
+        </center>
+        <hr>
+     </header>    
+
+     <!-- Konten Utama -->
+      <main>
+        <h1 align="center">Formulir Pendaftaran Peserta</h1>
+
+        <!-- Form  -->
+         <form action="#" method="post">
+
+        <fieldset>
+            <legend>Data Pribadi</legend>
+
+              <table width="100%" bgcolor="#DC95FF">
+            <tr>
+            <td>
+            <!-- Input -->
+             <label for="nama">Nama:</label><br>
+             <input type="text" name="nama" id="nama" placeholder="Masukan Nama Anda" required> <br><br>
+             
+             <label>Jenis Kelamin:</label><br>
+             <input type="radio" id="laki-laki" name="jenis_kelamin" value="laki-laki">
+             <label for="laki-laki">Laki-Laki</label>
+             <input type="radio" id="perempuan" name="jenis_kelamin" value="perempuan">
+             <label for="perempuan">Perempuan</label><br><br>
+
+             <label>Agama:</label><br>
+             <select id="agama" name="agama">
+                <!-- Agama Mayoritas -->
+                 <optgroup label="Agama Mayoritas">
+                    <option value="islam">Islam</option>
+                    <option value="kristem">Kristen</option>
+                    <option value="katolik">Katolik</option>
+                </optgroup>
+                
+                <!-- Agama Lain -->
+                <optgroup label="Agama Lain">
+                    <option value="hindu">Hindu</option>
+                    <option value="budha">Budha</option>
+                </optgroup>
+            </select><br><br>
+        
+
+             <label for="tanggal_lahir">Tanggal Lahir :</label><br>
+             <input type="date" name="tanggal_lahir" placeholder="Masukan tanggal lahir" required> <br><br>
+
+             <label for="alamat">Alamat:</label><br>
+             <textarea name="alamat" id="alamat" rows="4" cols="30" required></textarea> <br><br>
+             
+             </td>
+        </tr>
+    </table>
+        </fieldset>
+
+        <br>
+        
+        <fieldset>
+        <legend>Pendidikan</legend>
+
+        <table width="100%" bgcolor="#FFCC4D">
+            <tr>
+            <td>
+        
+        <p>
+            <label for="sd">SD:</label>
+            <input type="text" id="sd" name="sd">
+            Masuk: <input type="date" name="sd_masuk">
+            Keluar: <input type="date" name="sd_keluar">
+        </p>
+
+        <p>
+            <label for="smp">SMP:</label>
+            <input type="text" id="smp" name="smp">
+            Masuk: <input type="date" name="smp_masuk">
+            Keluar: <input type="date" name="smp_keluar">
+        </p>
+
+        <p>
+            <label for="sma">SMA:</label>
+            <input type="text" id="sma" name="sma">
+            Masuk: <input type="date" name="sma_masuk">
+            Keluar: <input type="date" name="sma_keluar">
+        </p>
+
+        </td>
+        </tr>
+    </table>
+    </fieldset>
+
+    <!-- PELATIHAN -->
+    <fieldset>
+        <legend>Pelatihan</legend>
+        
+        <table width="100%" bgcolor="#DC95FF">
+            <tr>
+            <td>
+        <!-- Pilihan Minat -->
+        <p>
+            Minat:<br>
+            <input type="checkbox" id="minat_html" name="minat" value="html"> <label for="minat_html">HTML</label>
+            <input type="checkbox" id="minat_css" name="minat" value="css"> <label for="minat_css">CSS</label>
+            <input type="checkbox" id="minat_js" name="minat" value="js"> <label for="minat_js">JavaScript</label>
+            <input type="checkbox" id="minat_php" name="minat" value="php"> <label for="minat_php">PHP</label>
+        </p>
+    
+       
+        <!-- Pilihan Kompetensi -->
+        <p>
+            Kompetensi:<br>
+            <input type="checkbox" id="komp_html" name="kompetensi" value="html"> <label for="komp_html">HTML</label>
+            <input type="checkbox" id="komp_css" name="kompetensi" value="css"> <label for="komp_css">CSS</label>
+            <input type="checkbox" id="komp_js" name="kompetensi" value="js"> <label for="komp_js">JavaScript</label>
+            <input type="checkbox" id="komp_php" name="kompetensi" value="php"> <label for="komp_php">PHP</label>
+        </p>
+
+        </td>
+        </tr>
+    </table>
+    </fieldset>
+
+    <!-- PILIH JURUSAN -->
+    <fieldset>
+        <legend>Pilih Jurusan</legend>
+
+        <table width="100%" bgcolor="#FFCC4D">
+            <tr>
+            <td>
+        <p>
+            <select id="jurusan" name="jurusan">
+                <!-- Teknik -->
+                <optgroup label="Teknik">
+                    <option value="teknik_informatika" selected>Teknik Informatika</option>
+                    <option value="teknik_elektro">Teknik Elektro</option>
+                    <option value="teknik_industri">Teknik Industri</option>
+                    <option value="teknik_sipil">Teknik Sipil</option>
+                </optgroup>
+
+                <!-- Ekonomi -->
+                <optgroup label="Ekonomi">
+                    <option value="te">Aakuntansi</option>
+                    <option value="ts">Manajemen</option>
+                    <option value="ts">Perbankan</option>
+                    <option value="ts">Bisnis Digital</option>
+                </optgroup>
+            </select>
+        </p>
+
+         </td>
+        </tr>
+    </table>
+    </fieldset>
+
+    <!-- TOMBOL AKSI -->
+    <p>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </p>
+</form>
+
+
+    </form>
+
+        <!-- Footer -->
+         <footer>
+            <hr>
+            <p align="center">&copy; 2026 by Nazwa</p>
+         </footer>
+      </main>
+</body>
+</html>
